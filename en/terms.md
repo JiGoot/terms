@@ -26,6 +26,14 @@ You agree to use JiGoot for lawful purposes only. You must not:
 - **Orders:** Orders placed through JiGoot are subject to availability and acceptance by the supplier. The status of your order will be updated as it progresses through the system.
 - **Payments:** Payments for orders will be processed through the Platform. You agree to pay all charges and applicable taxes associated with your order.
 
+### Pricing Accuracy and Order Finalization
+
+- Price Freshness: While we strive to provide real-time pricing, prices for items in your Cart are cached locally to ensure a seamless experience. Prices are validated against the live database at regular intervals. However, the final price of an item is only confirmed at the moment the "Place Order" button is pressed.
+
+- Merchant Fulfillment: All orders are subject to acceptance by the Merchant. A Merchant may reject an order due to sudden stock depletion or critical pricing errors. In the event of a rejection, any pre-authorized payments will be voided or refunded according to our Refund Policy.
+
+- Notification of Change: If a significant price change is detected during the checkout revalidation process, the platform will attempt to notify you before the transaction is finalized. By continuing, you agree to the price displayed in the final Order Summary.
+
 ### 6. Delivery
 - **Delivery Options:** JiGoot offers both platform-supported and supplier-supported delivery options. Availability may vary based on your location.
 - **Delivery Fees:** Delivery fees may apply and will be displayed at the time of order placement.
