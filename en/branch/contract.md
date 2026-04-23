@@ -18,6 +18,17 @@ The parties agree to the following terms and conditions:
 4. **Quality and Compliance.**
    The Supplier agrees to prepare and package the orders in accordance with the highest standards of quality, hygiene, and safety. The Supplier also agrees to comply with all applicable laws and regulations regarding food service, health, and sanitation. The Supplier is solely responsible for any claims, damages, or liabilities arising from the quality or safety of the food or the violation of any laws or regulations.
 
+
+### Price Latency and Order Acceptance
+
+- **Price Synchronization**: The Merchant acknowledges that the platform utilizes client-side caching to optimize performance in low-connectivity environments. Consequently, an Order may be submitted with a price reflecting the most recent "Revalidation Period" (e.g., 5–10 minutes). The Merchant agrees to honor the price displayed at the time of the User’s checkout if the discrepancy falls within this technical window.
+
+- **Right of Refusal**: The Merchant retains the ultimate right to accept or reject any incoming Order. However, the Merchant acknowledges that frequent rejections—specifically those based on price updates made during active shopping sessions—negatively impact their internal reliability rating and public reputation on the platform.
+
+- **Operational Recommendation**: To minimize price mismatches and customer dissatisfaction, the Merchant is advised to perform inventory and price adjustments during off-peak hours.
+
+- **User Awareness**: The Merchant understands that Users may not be immediately notified of price changes occurring mid-session and agrees that the platform is not liable for discrepancies arising from real-time price updates.
+
 5. **Delivery.**
    JiGoot, through its outsourced delivery partners, agrees to facilitate the delivery of orders to customers within the estimated delivery time displayed on JiGoot’s platform. JiGoot will use its best efforts to ensure that the orders are delivered in a timely and professional manner. JiGoot acknowledges that its third-party delivery partners are separate entities, and JiGoot shall not be held directly responsible for the conduct, actions, or performance of these partners.
    
